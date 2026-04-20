@@ -1,5 +1,11 @@
 # SmartMatch NLP
 
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Domain](https://img.shields.io/badge/Domain-NLP-teal)
+![Approach](https://img.shields.io/badge/Approach-Explainable%20Matching-1f6feb)
+![Tests](https://img.shields.io/badge/Tests-3%20passing-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-black)
+
 `SmartMatch NLP` is an explainable resume-to-job matching project built for portfolio and CV usage.
 It scores how well a resume fits a job description using a lightweight NLP pipeline:
 
@@ -11,6 +17,22 @@ It scores how well a resume fits a job description using a lightweight NLP pipel
 - transparent match explanations
 
 This project is intentionally designed to look strong on a junior-to-mid ML/NLP resume: it solves a real business problem, has a clean codebase, includes evaluation, and provides outputs that are easy to demo in interviews.
+
+## Recruiter Snapshot
+
+- Business problem: automate first-pass resume screening against job descriptions
+- What I built: an explainable NLP pipeline for skill extraction, ranking, and fit scoring
+- Technical signal: custom TF-IDF, taxonomy-based extraction, CLI tooling, benchmark evaluation, unit tests
+- Evidence: sample benchmark reaches `Top-1 Accuracy = 1.0`, `Top-3 Accuracy = 1.0`, `MRR = 1.0`
+
+## Results Snapshot
+
+| Area | Evidence |
+|---|---|
+| Matching quality | `76.6/100` on the built-in NLP engineer demo |
+| Retrieval quality | `Top-1 = 1.0`, `Top-3 = 1.0`, `MRR = 1.0` on the curated sample benchmark |
+| Engineering quality | modular package structure, CLI commands, sample dataset, automated tests |
+| Explainability | matched skills, missing skills, bonus skills, keyword overlap, seniority alignment |
 
 ## Tech Stack
 
@@ -139,6 +161,13 @@ Bonus skills   : Streamlit
 Keywords       : nlp
 ```
 
+## Interview Talking Points
+
+- Why explainability matters in recruiter tooling and screening workflows
+- Why taxonomy-based skill extraction is useful before moving to embedding-based retrieval
+- How weighted scoring combines semantic similarity, skill coverage, keyword coverage, and seniority alignment
+- How to extend this project into a deployable `FastAPI` service or recruiter-facing dashboard
+
 ## What Makes This CV-Worthy
 
 - Real hiring use case with direct business value
@@ -164,3 +193,7 @@ Keywords       : nlp
 ## CV Copy
 
 Ready-to-paste bullets are available in [docs/CV_BULLETS.md](docs/CV_BULLETS.md).
+
+## License
+
+This project is released under the [MIT License](LICENSE).
