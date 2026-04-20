@@ -1,0 +1,118 @@
+[
+  {
+    "name": "Python",
+    "category": "programming",
+    "aliases": ["python", "python 3"]
+  },
+  {
+    "name": "SQL",
+    "category": "data",
+    "aliases": ["sql", "postgresql queries", "mysql queries"]
+  },
+  {
+    "name": "NLP",
+    "category": "nlp",
+    "aliases": ["nlp", "natural language processing", "text mining"]
+  },
+  {
+    "name": "Transformers",
+    "category": "nlp",
+    "aliases": ["transformers", "bert", "hugging face", "huggingface"]
+  },
+  {
+    "name": "PyTorch",
+    "category": "ml",
+    "aliases": ["pytorch"]
+  },
+  {
+    "name": "spaCy",
+    "category": "nlp",
+    "aliases": ["spacy", "spaCy"]
+  },
+  {
+    "name": "scikit-learn",
+    "category": "ml",
+    "aliases": ["scikit-learn", "sklearn"]
+  },
+  {
+    "name": "Machine Learning",
+    "category": "ml",
+    "aliases": ["machine learning", "ml models", "ml"]
+  },
+  {
+    "name": "FastAPI",
+    "category": "backend",
+    "aliases": ["fastapi"]
+  },
+  {
+    "name": "Docker",
+    "category": "devops",
+    "aliases": ["docker", "containerization"]
+  },
+  {
+    "name": "MLflow",
+    "category": "mlops",
+    "aliases": ["mlflow", "experiment tracking"]
+  },
+  {
+    "name": "Airflow",
+    "category": "data",
+    "aliases": ["airflow", "apache airflow"]
+  },
+  {
+    "name": "AWS",
+    "category": "cloud",
+    "aliases": ["aws", "amazon web services", "s3", "ec2"]
+  },
+  {
+    "name": "Redis",
+    "category": "backend",
+    "aliases": ["redis"]
+  },
+  {
+    "name": "PostgreSQL",
+    "category": "database",
+    "aliases": ["postgresql", "postgres"]
+  },
+  {
+    "name": "Power BI",
+    "category": "analytics",
+    "aliases": ["power bi", "powerbi"]
+  },
+  {
+    "name": "Excel",
+    "category": "analytics",
+    "aliases": ["excel", "spreadsheet modeling"]
+  },
+  {
+    "name": "Statistics",
+    "category": "analytics",
+    "aliases": ["statistics", "statistical analysis"]
+  },
+  {
+    "name": "A/B Testing",
+    "category": "analytics",
+    "aliases": ["a/b testing", "ab testing", "experiment design"]
+  },
+  {
+    "name": "Data Visualization",
+    "category": "analytics",
+    "aliases": ["data visualization", "dashboarding", "dashboards"]
+  },
+  {
+    "name": "LLM",
+    "category": "nlp",
+    "aliases": ["llm", "large language models", "language models"]
+  },
+  {
+    "name": "RAG",
+    "category": "nlp",
+    "aliases": ["rag", "retrieval augmented generation"]
+  },
+  {
+    "name": "Streamlit",
+    "category": "product",
+    "aliases": ["streamlit"]
+  }
+]
+

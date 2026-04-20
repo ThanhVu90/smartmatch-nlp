@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smartmatch-nlp"
+version = "0.1.0"
+description = "Explainable NLP resume-to-job matching project for CV and portfolio."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+smartmatch = "smartmatch_nlp.cli:main"
+
+[tool.setuptools]
+packages = ["smartmatch_nlp"]
+

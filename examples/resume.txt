@@ -1,0 +1,4 @@
+NLP Engineer with experience in Python, Transformers, PyTorch, FastAPI, Docker, and spaCy.
+Built text classification pipelines, evaluation scripts, and API services for document understanding.
+Worked closely with product and backend teams to ship machine learning features into production.
+

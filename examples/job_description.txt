@@ -1,0 +1,4 @@
+We are looking for an NLP Engineer to develop text classification and information extraction systems.
+Requirements: Python, NLP, Transformers, PyTorch, FastAPI, Docker, and MLflow.
+The ideal candidate can evaluate models, deploy APIs, and communicate with cross-functional teams.
+

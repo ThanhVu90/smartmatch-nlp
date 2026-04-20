@@ -1,0 +1,27 @@
+[
+  {
+    "id": "job_nlp",
+    "title": "NLP Engineer",
+    "description": "We are hiring an NLP Engineer to build text classification and information extraction systems for customer support automation. Requirements include Python, NLP, Transformers, PyTorch, FastAPI, Docker, and MLflow. Experience with model evaluation, API deployment, and production-ready machine learning services is preferred. Candidates with exposure to spaCy are a plus. This is a mid-level role."
+  },
+  {
+    "id": "job_ml",
+    "title": "Machine Learning Engineer",
+    "description": "Looking for a Machine Learning Engineer with Python, scikit-learn, MLflow, Docker, AWS, and Airflow. The role focuses on training pipelines, experiment tracking, feature engineering, and deploying machine learning models into production. Experience with PostgreSQL and backend APIs is useful. This is a mid-level role."
+  },
+  {
+    "id": "job_backend",
+    "title": "Backend Engineer",
+    "description": "We need a Backend Engineer experienced in Python, FastAPI, PostgreSQL, Redis, Docker, and AWS. The engineer will design APIs, optimize data access layers, and deploy services that support internal analytics products. Experience with monitoring, clean architecture, and system design is expected. This is a senior role."
+  },
+  {
+    "id": "job_analyst",
+    "title": "Product Data Analyst",
+    "description": "Hiring a Product Data Analyst with strong SQL, Excel, Power BI, Statistics, A/B Testing, and Data Visualization skills. The role includes building dashboards, analyzing experiments, and communicating insights to product managers and stakeholders. Python is a bonus. This is a junior role."
+  },
+  {
+    "id": "job_llm",
+    "title": "LLM Application Engineer",
+    "description": "We are building LLM-powered internal tools and need an engineer with Python, NLP, LLM, RAG, FastAPI, Docker, and AWS experience. The role includes prompt design, retrieval pipelines, evaluation, and shipping end-to-end APIs for enterprise workflows. Experience with Transformers and Streamlit is preferred. This is a mid-level role."
+  }
+]

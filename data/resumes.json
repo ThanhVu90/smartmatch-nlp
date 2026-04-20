@@ -1,0 +1,33 @@
+[
+  {
+    "id": "resume_nlp",
+    "candidate_name": "Linh Nguyen",
+    "target_job_id": "job_nlp",
+    "text": "NLP Engineer with 2 years of experience building text classification and named entity recognition systems. Worked extensively in Python, NLP, Transformers, PyTorch, spaCy, Docker, and FastAPI. Built internal APIs for document processing, ran model evaluation experiments, and created a Streamlit demo for stakeholders. Comfortable collaborating with backend teams to ship machine learning features into production. Mid-level profile."
+  },
+  {
+    "id": "resume_ml",
+    "candidate_name": "Minh Tran",
+    "target_job_id": "job_ml",
+    "text": "Machine Learning Engineer with experience in Python, scikit-learn, MLflow, Airflow, Docker, and AWS. Built training pipelines for churn prediction, automated experiment tracking, and deployed batch inference jobs with cloud storage integration. Worked with PostgreSQL and feature engineering pipelines. Mid-level profile."
+  },
+  {
+    "id": "resume_backend",
+    "candidate_name": "Bao Le",
+    "target_job_id": "job_backend",
+    "text": "Senior backend engineer focused on Python API development using FastAPI, PostgreSQL, Redis, Docker, and AWS. Designed service-oriented systems, optimized database queries, and built scalable backend services for analytics and internal platforms. Experienced in clean architecture, deployment workflows, and performance tuning."
+  },
+  {
+    "id": "resume_analyst",
+    "candidate_name": "Trang Pham",
+    "target_job_id": "job_analyst",
+    "text": "Junior product analyst with hands-on experience in SQL, Excel, Power BI, Statistics, A/B Testing, and Data Visualization. Built reporting dashboards, analyzed funnel conversion, and prepared experiment readouts for product managers. Also used Python for light automation and data cleaning."
+  },
+  {
+    "id": "resume_llm",
+    "candidate_name": "Huy Vo",
+    "target_job_id": "job_llm",
+    "text": "Engineer building internal AI tools with Python, NLP, LLM, RAG, FastAPI, Docker, AWS, and Transformers. Developed retrieval pipelines, prompt evaluation workflows, and API services that integrate document search with language models. Created a Streamlit prototype and collaborated on production deployment. Mid-level profile."
+  }
+]
+
